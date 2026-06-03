@@ -16,3 +16,15 @@ This problem is a classic exercise in state‑space search. The goal is to demon
 - **Constraint:** Solve in **≤ 15 steps**
 
 ## Repository Structure
+├── gallon_bucket.py # Main Python solution using BFS
+└── README.md # This file
+
+## Setup
+
+### Prerequisites
+- Python 3.x (no third-party packages required)
+
+### Clone the repository
+```bash
+git clone https://github.com/RossJiao/gallon-bucket-project.git
+cd gallon-bucket-project
